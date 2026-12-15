@@ -42,3 +42,31 @@ console.log(student.greeting1());
 
 
 //*********************Object-2*****************
+//const newuUser = new Object()     //singleton
+const newuUser  ={}                 //non-singleton
+user.id = "455";
+user.name= "Abtahi";
+user.logIn = false;
+
+console.log(user);
+
+
+const regUser = {
+    email : "abtahi@gpt.com",
+    fullname: {
+        usename: {
+            firstname: "Akib",
+            lastname: "Chowdhury"
+        }
+    }
+}
+console.log(regUser.fullname);
+console.log(regUser.fullname.usename.lastname);  //Chowdhury
+
+
+const obj1 = {1: "a", 2: "b"}
+const obj2 = {1: "c", 2: "d"}
+//const obj3 = {obj1, obj2}   //object into object
+const obj3 = Object.assign({}, obj1, obj2)
+
+console.log(obj3);
