@@ -70,3 +70,27 @@ const obj2 = {1: "c", 2: "d"}
 const obj3 = Object.assign({}, obj1, obj2)
 
 console.log(obj3);
+
+
+
+
+
+//***********************Object destructuring and JSON API******************
+const course = {
+    name: "JS",
+    price: 20,
+    instractor: "Abtahi"
+}
+console.log(course.instractor);    //Abtahi
+
+
+const {instractor: inst} = course;
+console.log(instractor);  //Abtahi
+console.log(inst);      //Abtahi
+
+//JSON
+// {
+//     "name": "Abtahi",
+//     "title": "student",
+//     "location": "Dhaka"
+// }
